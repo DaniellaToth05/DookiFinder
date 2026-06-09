@@ -4,6 +4,13 @@
 A mobile application that helps University of Guelph students quickly 
 locate washrooms across campus based on their needs.
 
+## Demo!
+<div align="center">
+   
+https://github.com/user-attachments/assets/d3a32e25-1ca2-4673-996e-a1cc5e9e9d57
+
+</div>
+
 ---
 
 ## Features
